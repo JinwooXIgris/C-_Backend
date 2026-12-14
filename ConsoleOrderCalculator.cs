@@ -101,7 +101,7 @@ decimal         discountSubTotal = subtotal - discountAmount;
                 }
 
                 Console.Write("How many are you purchasing? ");
-                if (!int.TryParse(Console.ReadLine(), out int addedQty))
+                if (!int.TryParse(Console.ReadLine(), out int addedQty) || addedQty < 1)
                 {
                     Console.WriteLine("That's not a valid number. Try again");  
                     continue;
@@ -143,13 +143,13 @@ decimal         discountSubTotal = subtotal - discountAmount;
                     Console.WriteLine("That's not a valid number. Try again");
                     continue;  
                 }
-
+                
                 // Convert to actual index
                 int cartIndex = cartNo - 1;
                 // Item selected for removal
                 var currentItem = cart[cartIndex];
                 Console.Write("How many do you want to remove? ");
-                if (!int.TryParse(Console.ReadLine(), out int removeQty))
+                if (!int.TryParse(Console.ReadLine(), out int removeQty) || removeQty < 1)
                 {
                     Console.WriteLine("That's not a valid number. Try again"); 
                     continue; 
@@ -163,6 +163,9 @@ decimal         discountSubTotal = subtotal - discountAmount;
                     cart[cartIndex] = (currentItem.Name, currentItem.itemPrice, currentItem.quantity - removeQty);
                 }
 
+            } else
+            {
+                Console.WriteLine("Invalid input. Acceptable inputs are: A, a, D, d, R, r. Try again.");
             }
             
         }
