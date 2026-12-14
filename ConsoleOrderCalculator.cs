@@ -43,7 +43,7 @@ class ConsoleOrderCalculator
         // While loop for requesting user inputs
         while (true)
         {
-            Console.Write("What action do you want to take? [A]dd item, [R]emove item, or [D]one");
+            Console.WriteLine("What action do you want to take? [A]dd item, [R]emove item, or [D]one");
             string input = Console.ReadLine()?.Trim().ToUpper();
 
             if (input == "D")
