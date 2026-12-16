@@ -1,5 +1,3 @@
-# C-_Backend
-
 # Console Order Calculator
 
 ## Introduction
@@ -24,13 +22,19 @@ The goal of this project was to practice core C# fundamentals—typed variables,
 
 1. Clone the repository:
    ```bash
-   git clone <repository-url>
-   cd <project-folder>
+   git clone git@github.com:JinwooXIgris/ConsoleOrderCalculator.git
+   cd ConsoleOrderCalculator
 Run the program:
 
 bash
-dotnet run
+dotnet run ConsoleOrderCalculator.cs
 Follow the on-screen prompts to add items, remove items, and generate your receipt.
+
+Example Output
+Below is an example session showing catalog browsing, adding items, partially removing an item from the cart, and generating the final formatted receipt:
+
+![Console Order Calculator example output](./screenshots/example-output.png)
+
 
 Skills Demonstrated
 By completing this project, I practiced and demonstrated:
