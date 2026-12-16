@@ -8,7 +8,7 @@ The goal of this project was to practice core C# fundamentals—typed variables,
 
 ## Features
 
-- **Storefront catalog** — Displays inventory as a 1-based numbered menu with formatted prices.
+- **Storefront catalog** — Displays inventory as a numbered list starting at 1, with formatted prices, so users can select tools by number instead of typing full names.
 - **Interactive command loop** — Supports `[A]dd`, `[R]emove`, and `[D]one`, case-insensitive.
 - **Cart management** — Tracks selected items and quantities independently from store inventory.
 - **Duplicate merging** — Adding an item already in the cart increments its quantity instead of creating a duplicate entry.
